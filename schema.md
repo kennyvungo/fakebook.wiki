@@ -5,6 +5,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
+| `first_name`      | string    | not null, indexed.        |
+| `last_name`       | string    | not null, indexed.        |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -22,7 +24,6 @@
 | `id`                 | bigint    | not null, primary key          |
 | `body`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
-| `wall_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -34,7 +35,8 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
+| `likeable_id`     | bigint.   | not null, indexed, foreign key |
+| `likeable_type`   | string.   | not null, indexed,             |
 | `like_id`         | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
