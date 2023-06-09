@@ -7,7 +7,7 @@ Fakebook, a clone of Facebook, is a social media application that allows users t
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating posts & likes)
-  + Users can add other users as friends
+  + Users have a public profile of their own posts
 
 
 ### 3. Posts (06/19, 2 days)
