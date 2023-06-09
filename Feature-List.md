@@ -1,15 +1,17 @@
 #  Feature List
 
-Fakebook, a social media clone, is a social media application that allows users to make posts, add friends, like and comment on other posts.
+Fakebook, a clone of Facebook, is a social media application that allows users to make posts, add friends, like and comment on other posts.
 ### 1. Hosting (06/16/2023)
 
 ### 2. New account creation, login, and guest/demo login (06/17, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating posts & likes)
+  + Users can add other users as friends
+
 
 ### 3. Posts (06/19, 2 days)
-  + Logged in users can create chirps
+  + Logged in users can create posts
   + Users can view posts
   + Logged in users can edit existing their current posts
 
