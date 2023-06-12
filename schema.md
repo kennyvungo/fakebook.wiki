@@ -17,6 +17,7 @@
 + index on `session_token, unique: true`
 + `has_many posts`
 + `has_many likes`
++ `has_many comments`
   
 ## `posts`
 | column name          | data type | details                        |
