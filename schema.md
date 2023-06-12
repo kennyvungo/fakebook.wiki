@@ -37,7 +37,6 @@
 | `id`              | bigint    | not null, primary key          |
 | `likeable_id`     | bigint.   | not null, indexed, foreign key |
 | `likeable_type`   | string.   | not null, indexed,             |
-| `like_id`         | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
