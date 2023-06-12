@@ -57,7 +57,7 @@
 
 + `user_id` references `users`  
 + index on `:user_id,
-+ [user_id, likeable_id, likeable_type] unique: true`
++ `[user_id, likeable_id, likeable_type]` unique: true
 + `belongs_to user`
 + `belongs_to :likeable, polymorphic: true`
 
@@ -67,6 +67,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `usera_id`        | bigint    | not null, indexed, foreign key |
-| `userb_id`        | bigint   | not null, indexed, foreign key | 
+| `userb_id`        | bigint    | not null, indexed, foreign key  | 
++ `[usera_id,userb_id]` unique: true
             
 
